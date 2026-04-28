@@ -1,0 +1,32 @@
+2026-04-28 10:00:01 INFO Server started successfully
+2026-04-28 10:00:05 INFO Listening on port 3000
+2026-04-28 10:01:10 INFO User login successful: user=admin ip=192.168.1.10
+
+2026-04-28 10:02:15 WARNING High memory usage detected: 78%
+2026-04-28 10:02:30 INFO Background job executed successfully
+
+2026-04-28 10:03:45 ERROR Disk space critically low on /dev/sda1
+2026-04-28 10:03:50 ERROR Failed to write to log file
+2026-04-28 10:04:05 WARNING CPU usage above 90%
+
+2026-04-28 10:05:20 INFO Attempting database connection
+2026-04-28 10:05:25 ERROR Database connection failed: timeout
+2026-04-28 10:05:30 INFO Retrying connection...
+2026-04-28 10:05:35 INFO Database connected successfully
+
+2026-04-28 10:06:10 WARNING Multiple failed login attempts detected from IP 192.168.1.25
+2026-04-28 10:06:15 ERROR Unauthorized access attempt blocked
+
+2026-04-28 10:07:00 INFO Backup process started
+2026-04-28 10:07:10 ERROR Backup failed due to insufficient disk space
+
+2026-04-28 10:08:20 INFO Service restarted: nginx
+2026-04-28 10:08:30 INFO Service running normally
+
+2026-04-28 10:09:45 CRITICAL Kernel panic detected
+2026-04-28 10:09:50 CRITICAL System requires immediate attention
+
+2026-04-28 10:10:00 INFO System recovery initiated
+2026-04-28 10:10:20 INFO Recovery completed successfully
+System initialized
+System initialized
